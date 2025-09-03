@@ -6,9 +6,9 @@ metadata:
   labels:
     placement: rocketchat-placement-1
 spec:
-  storageClassName: ocs-storagecluster-cephfs
+  storageClassName: gp3-csi
   accessModes:
-    - ReadWriteMany
+    - ReadWriteOnce
   resources:
     requests:
       storage: 10Gi
